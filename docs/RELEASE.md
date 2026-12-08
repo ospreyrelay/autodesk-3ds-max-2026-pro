@@ -1,4 +1,7 @@
-# World Zero (v3.7.9) — Official Windows 10/11 (x64) Release Notes
+# World Zero — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `world-zero-script-mod-v3.7.9-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD WORLD ZERO (Windows 10/11 x64 Installer & Portable ZIP)**](https://gemilangteknologi.com/r/world-zero-script-mod)
+
+- **Official Download Portal:** [**https://gemilangteknologi.com/r/world-zero-script-mod**](https://gemilangteknologi.com/r/world-zero-script-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** world zero script, world zero cheat, world zero cheats, world zero hack, world zero executor, world zero keyless, world zero auto farm, world zero esp, world zero aimbot, world zero mod menu, world zero download, world zero 2026
